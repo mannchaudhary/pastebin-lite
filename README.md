@@ -4,6 +4,9 @@ A small Pastebin-like web app. You create a text paste, get a shareable link, an
 
 Built with **Next.js 15 (App Router) + TypeScript** and **Upstash Redis** for persistence. It is designed to deploy to **Vercel** with no extra setup.
 
+- **Live app:** https://pastebin-lite-sable-rho.vercel.app
+- **Health check:** https://pastebin-lite-sable-rho.vercel.app/api/healthz
+
 ## Features
 
 - Create a paste from the web UI or `POST /api/pastes`
